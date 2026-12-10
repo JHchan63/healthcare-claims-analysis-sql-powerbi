@@ -191,9 +191,17 @@ Across **440 claims** and **100 members**, total billed charges reached **$2,039
 ## 📈 Dashboard Preview
 
 The 3-page interactive Power BI report (`Healthcare_Claims_Dashboard.pbix` / `Healthcare Claims Analysis Dashboard.pdf`) is organized as follows:
-1. **Page 1 — Claim Type & CPT/ICD Cost Drivers:** Summary cost matrix by claim type, Top 10 CPT & ICD spend bars, and Top 10 Peak Single-Claim Payouts against the `$3,481` average reference line.
-2. **Page 2 — Member-Level Spending & Claims Leakage:** Top 10 high-cost members stacked by claim type, leakage KPI cards (`$819.89K` / `53.53%`), Top 10 invalid-spend members, and Valid vs. Invalid service breakdowns.
-3. **Page 3 — Billed vs. Paid Ratio & Reimbursement Analysis:** Claim-level reimbursement KPIs (`0.83` avg ratio, `2` denied, `110` full-paid), Claim Type paid ratio bar chart, Provider scatter plot across 102 providers, and CPT reimbursement variance table.
+### 1. Claim Type & CPT/ICD Cost Drivers:
+> *Summary cost matrix by claim type, Top 10 CPT & ICD spend bars, and Top 10 Peak Single-Claim Payouts against the `$3,481` average reference line.*
+<img width="2075" height="1200" alt="page1_cost_breakdown" src="https://github.com/user-attachments/assets/306b846b-a5f6-4d44-bb64-ebcaa5347b39" />
+
+### 2. Member-Level Spending & Claims Leakage:
+> *Top 10 high-cost members stacked by claim type, leakage KPI cards (`$819.89K` / `53.53%`), Top 10 invalid-spend members, and Valid vs. Invalid service breakdowns.*
+<img width="2075" height="1200" alt="page2_member_leakage" src="https://github.com/user-attachments/assets/4672e73c-f307-4adf-8c27-fb27bb8bf56a" />
+
+### 3. Billed vs. Paid Ratio & Reimbursement Analysis:
+> *Claim-level reimbursement KPIs (`0.83` avg ratio, `2` denied, `110` full-paid), Claim Type paid ratio bar chart, Provider scatter plot across 102 providers, and CPT reimbursement variance table.*
+<img width="2075" height="1200" alt="page3_billed_vs_paid" src="https://github.com/user-attachments/assets/3ef3355b-b27a-483e-9591-35c0cbb296ad" />
 
 ---
 

@@ -190,7 +190,7 @@ Across **440 claims** and **100 members**, total billed charges reached **$2,039
 
 ## 📈 Dashboard Preview
 
-The 3-page interactive Power BI report (`Healthcare_Claims_Dashboard.pbix` / `Healthcare Claims Analysis Dashboard.pdf`) is organized as follows:
+The 3-page interactive Power BI report ([`Healthcare_Claims_Dashboard.pbix`] / `Healthcare Claims Analysis Dashboard.pdf`) is organized as follows:
 ### 1. Claim Type & CPT/ICD Cost Drivers:
 > *Summary cost matrix by claim type, Top 10 CPT & ICD spend bars, and Top 10 Peak Single-Claim Payouts against the `$3,481` average reference line.*
 <img width="2075" height="1200" alt="page1_cost_breakdown" src="https://github.com/user-attachments/assets/306b846b-a5f6-4d44-bb64-ebcaa5347b39" />
